@@ -4,7 +4,7 @@ import numpy as N
 from pylab import *
 import pdb
 from scipy.special import jn, yn
-from scipy.integrate import quad, quadrature, romberg
+from scipy.integrate import quad 
 from scipy.interpolate import interp1d
 import lmfit as lm
 from scipy.optimize import least_squares

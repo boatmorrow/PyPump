@@ -98,7 +98,7 @@ def estimate_theis_params_scipy(S,S_high,S_low,T,T_high,T_low,s_obs,r,Q,t_obs,er
 #Cooper-Jacob
 def cooper_jacob(S,T,r,Q,t):
     '''calculates the drawdown time series for a confined aquifer using the cooper-jacob equation, at distance r (m) from well, given S the storativity (Ss*b) (m3/m3), T transmissivity in m2/s Q dischage in m3/s, and t time desired in seconds. Returns the drawdown at distance r  and time t in meters.'''
-    s = (2.3*Q)/(4*np.pi*T)*np.log10((2.25*T*t)/(r**2*S))
+    s = (2.303*Q)/(4*np.pi*T)*np.log10((2.25*T*t)/(r**2*S))
     u = (r**2*S)/(4*T*t)
 #    if u >= 0.01:
 #        print 'Cooper-Jacob conditions not satisfied, use theis'''
