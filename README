@@ -3,4 +3,8 @@ PyPump is a suite of utilities for interpreting slug and pump tests using python
     PyPump contains some utlitity to read csv data files from solisnt transducers and create python pickle objects.
     PyPump is offered as is, with lots of utility yet to be added.
 
+Example notebooks:
+- Examp/MultiHandtush.ipynb demonstrates a leaky-aquifer comparison using Handtush.
+- Examp/MultiNeumann.ipynb demonstrates an unconfined-aquifer comparison using the Neuman 1972 solution.
+
 Written by: W. Payton Gardner - University of Montana 
